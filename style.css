@@ -44,3 +44,8 @@ p { margin: 0 0 18px; }
   header { margin-bottom: 28px; }
   h1 { font-size: 28px; }
 }
+
+.name-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 20px; margin-bottom: 24px; }
+.name-row h1 { margin: 0; }
+.contact-links { display: flex; flex-wrap: wrap; gap: 9px; font-size: 14px; }
+.contact-links a + a { border-left: 1px solid #ddd; padding-left: 9px; }
